@@ -1,3 +1,4 @@
+```ruby
 require 'action_view'
 require 'nokogiri'
 
@@ -64,3 +65,4 @@ namespace :wordpress do
     end
   end
 end
+```
