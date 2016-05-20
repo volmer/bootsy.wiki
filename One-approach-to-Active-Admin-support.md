@@ -1,6 +1,7 @@
 This is how Bootsy can be integrated in Active Admin:
 
 # 0. Follow standard bootsy gem setup procedures
+[Instructions here :-)](https://github.com/volmer/bootsy#installation)
 
 # 1. Include helpers in Application controller
 
