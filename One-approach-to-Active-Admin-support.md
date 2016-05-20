@@ -76,3 +76,6 @@ Location: config/initializers/assets.rb
 Rails.application.config.assets.precompile += %w( bootsy/gallery-loader.gif )
 ```
 
+# 5. Some issues with layout
+**FYI:** *I did had some issues with the whole app CSS but I am not sure if it was due to importing CSS required for Bootsy or for another HTML/JS/CSS SPA I bundled along with the AA app*
+
